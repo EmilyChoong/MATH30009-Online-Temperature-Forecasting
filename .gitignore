@@ -16,3 +16,5 @@ __pycache__/
 
 # too big for GitHub (>100 MB) - regenerate with: python online.py
 outputs/predictions.csv
+outputs/agg_pred.csv
+outputs/agg_weights.csv

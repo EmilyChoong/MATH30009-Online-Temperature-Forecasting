@@ -38,9 +38,8 @@ BASELINES = {                    # name -> function(y, k)
 }
 
 # ---------------------------------------------------------------- settings
-RUN_MODELS = ["ARCOR"]
-# ["AROWR", "ARCOR", "RLS", "CR-RLS", "AAR", "LASER"]  # which models to run (subset of MODELS.keys())
-RUN_BASELINES = [] # ["persistence", "yesterday"]
+RUN_MODELS = ["AROWR", "ARCOR", "RLS", "CR-RLS", "AAR", "LASER"]  # which models to run (subset of MODELS.keys())
+RUN_BASELINES = ["persistence", "yesterday"]
 P_GRID = range(3, 9)             # numbers of basis functions / knots: p = 3..7
 KS = tuple(range(1, 13))         # horizons k = 1..12
 TUNE_FRAC = 0.2                  # first 20% of hours used for tuning
